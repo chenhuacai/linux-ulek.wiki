@@ -7,7 +7,7 @@
 ### 勘误表：
 1，第103页，表2-4，xhci_hcd_init()的功能描述中，EHCI应为XHCI。  --感谢刘世伟
 
-2，……
+2，第340页，Δvruntime = (Δruntime * NICE_0_LOAD * Curr->load.weight) >> 32，应为Δvruntime = (Δruntime * NICE_0_LOAD * Curr->load.inv_weight) >> 32。  --感谢刘立超
 
 3，……
  
