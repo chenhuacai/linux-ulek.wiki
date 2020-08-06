@@ -9,5 +9,5 @@
 
 2，第340页，Δvruntime = (Δruntime * NICE_0_LOAD * Curr->load.weight) >> 32，应为Δvruntime = (Δruntime * NICE_0_LOAD * Curr->load.inv_weight) >> 32。  --感谢刘立超
 
-3，……
+3，第220页，图4-14，页表项长度为64，所以左上角的31应为63，同时图中的VPN应为PFN。
  
